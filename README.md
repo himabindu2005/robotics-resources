@@ -46,6 +46,8 @@
 
 ## Education & Research
 
+- [BotsTest](https://botstest.com/) — Browse robotics learning roadmaps and find task-specific models, datasets, and benchmark sources.
+
 ### Mathematical Concepts
 
 - [Kalman filter](https://www.bzarg.com/p/how-a-kalman-filter-works-in-pictures/)
